@@ -6,6 +6,8 @@
 
 The zip holds the 33 WAVs, `manifest.json`, `CHECKS.md` and `LICENCE.txt`.
 
+**More:** [Retro Game SFX Pack 1](https://github.com/claudeisunrealengine-blip/retro-game-sfx-pack-1) (also free).
+
 ## Licence (summary; the full text is `LICENCE.txt` in the zip)
 
 - Free to use, edited or unchanged, in games, apps, videos, streams and podcasts, including commercial ones. Credit is welcome, not required.
